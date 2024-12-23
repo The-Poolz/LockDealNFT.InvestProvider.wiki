@@ -1,5 +1,10 @@
 # v1.0.1 Transactions
 
+**BSC Testnet Contract address:** 
+```solidity
+0x26285e5e5e721C59775CBd3D1cE7210A24631dA8
+```
+
 | Description   |     Func Signature | Transaction |
 |----------|:-------------:|------:|
 | **Deployment** | `0x60a03461` |    [link](https://testnet.bscscan.com/tx/0xe35a1ac42fbd89b13d426671a7890d54258d2928175f055d9d0c955a3a2ebf94) |
