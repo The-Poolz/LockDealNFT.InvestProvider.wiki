@@ -5,7 +5,7 @@
 0x26285e5e5e721C59775CBd3D1cE7210A24631dA8
 ```
 
-| Description   |     Func Signature | Transaction |
+| Description   |     Func Selector | Transaction |
 |----------|:-------------:|------:|
 | **Deployment** | `0x60a03461` |    [link](https://testnet.bscscan.com/tx/0xe35a1ac42fbd89b13d426671a7890d54258d2928175f055d9d0c955a3a2ebf94) |
 | **CreateNewPool with `msg.sender` as owner** |  `0x78ed4b90` | [link](https://testnet.bscscan.com/tx/0xc04ba3b10afd4d041510ae0c48c1173eb7696b4ce38912bfd22e293c62a6c497) |
