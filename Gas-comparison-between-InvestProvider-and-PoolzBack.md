@@ -1,4 +1,3 @@
-# Gas comparison between InvestProvider and PoolzBack
 In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set to **$700**.
 
 **BSC mainnet PoolzBack address:**
