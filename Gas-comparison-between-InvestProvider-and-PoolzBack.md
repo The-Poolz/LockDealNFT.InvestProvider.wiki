@@ -14,9 +14,11 @@ In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set
 | **CreateNewPool with different signature owners** |  `428,992` |+11.17%|3|$0.90|[link](https://testnet.bscscan.com/tx/0x4154db749dc7a6ae972c8125050f66a7949429226f2b2d031c57b4c38679a649) |
 ### Invest in Pool
 
-| Description   |     gas usage |% Difference| Num Logs | ~USD Price | Transaction |
+| Description   |     ~gas usage |% Difference| Num Logs | ~USD Price | Transaction |
 |----------|:-------------:|------:|------:|------:|---:|
 | **Old Invest ERC20** |  `297,256` |-|9|$0.62|[link](https://bscscan.com/tx/0x02cd771c730372ba6b2defc40935afd534aa639b98dbef2f67e93770696fb244) |
 | **Old Invest ETH** |  `363,915` |+22.46%|9|$0.76|[link](https://bscscan.com/tx/0x870fdfa16bc8a82229e59676f11e33950af8077906f4f26143801f41034da304) |
 | **Invest v1.0.1**  |  `145,512` |-51.05%|4|$0.31|[link](https://testnet.bscscan.com/tx/0xc63697ec0dcb8c86306da4416eb592b3eebfb8d706701b2b3dc52afa1ea6cb74) |
 | **Invest v1.1.0**  |  `424,150` |+42.72%|9|$0.91|[link](https://testnet.bscscan.com/tx/0xb09c9cebe39193e3104472cb6e124dfe42e5d83851cd5965787a4216ceccdb81) |
+| **Invest with double sig (cancun evm)** | `397,879`|+33.85%|9|$0.85|[link](https://testnet.bscscan.com/tx/0xbc067c9527ca852b0e2cfa1afc71ecf92536424dc4e9afe34333e76f4f687377) |
+| **Transfer directly to vault**| `375,626`|+26.38%|9|$0.78|[link](https://testnet.bscscan.com/tx/0xa8b61616f5648b1e6c1a94eeee400e47b905221ea0328ed16f4b5ee3278c06d7) |
