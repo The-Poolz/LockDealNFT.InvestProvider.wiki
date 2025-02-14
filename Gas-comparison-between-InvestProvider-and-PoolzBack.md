@@ -17,5 +17,6 @@ In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set
 | Description   |     gas usage |% Difference| Num Logs | ~USD Price | Transaction |
 |----------|:-------------:|------:|------:|------:|---:|
 | **Old Invest ERC20** |  `297,256` |-|9|$0.62|[link](https://bscscan.com/tx/0x02cd771c730372ba6b2defc40935afd534aa639b98dbef2f67e93770696fb244) |
-| **Old Invest ETH** |  `363,915` |+22.42%|9|$0.76|[link](https://bscscan.com/tx/0x870fdfa16bc8a82229e59676f11e33950af8077906f4f26143801f41034da304) |
-| **New Invest** |  `145,512` |-50.96%|4|$0.31|[link](https://testnet.bscscan.com/tx/0xc63697ec0dcb8c86306da4416eb592b3eebfb8d706701b2b3dc52afa1ea6cb74) |
+| **Old Invest ETH** |  `363,915` |+22.46%|9|$0.76|[link](https://bscscan.com/tx/0x870fdfa16bc8a82229e59676f11e33950af8077906f4f26143801f41034da304) |
+| **Invest v1.0.1**  |  `145,512` |-51.05%|4|$0.31|[link](https://testnet.bscscan.com/tx/0xc63697ec0dcb8c86306da4416eb592b3eebfb8d706701b2b3dc52afa1ea6cb74) |
+| **Invest v1.1.0**  |  `424,150` |+42.72%|9|$0.91|[link](https://testnet.bscscan.com/tx/0xb09c9cebe39193e3104472cb6e124dfe42e5d83851cd5965787a4216ceccdb81) |
