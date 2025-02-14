@@ -21,4 +21,4 @@ In the tests, the gas price was set to **3 gwei**, and the **BNB** price was set
 | **Invest v1.0.1**  |  `145,512` |-51.05%|4|$0.31|[link](https://testnet.bscscan.com/tx/0xc63697ec0dcb8c86306da4416eb592b3eebfb8d706701b2b3dc52afa1ea6cb74) |
 | **Invest v1.1.0**  |  `424,150` |+42.72%|9|$0.91|[link](https://testnet.bscscan.com/tx/0xb09c9cebe39193e3104472cb6e124dfe42e5d83851cd5965787a4216ceccdb81) |
 | **Invest with double sig (cancun evm)** | `397,879`|+33.85%|9|$0.85|[link](https://testnet.bscscan.com/tx/0xbc067c9527ca852b0e2cfa1afc71ecf92536424dc4e9afe34333e76f4f687377) |
-| **Transfer directly to vault**| `375,626`|+26.38%|9|$0.78|[link](https://testnet.bscscan.com/tx/0xa8b61616f5648b1e6c1a94eeee400e47b905221ea0328ed16f4b5ee3278c06d7) |
+| **Transfer directly to vault (cancun evm)**| `375,626`|+26.38%|9|$0.78|[link](https://testnet.bscscan.com/tx/0xa8b61616f5648b1e6c1a94eeee400e47b905221ea0328ed16f4b5ee3278c06d7) |
